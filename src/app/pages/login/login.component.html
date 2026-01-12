@@ -1,0 +1,31 @@
+<app-default-login-layout 
+  title="Login into your account"
+  primaryBtnText="Login Now"
+  secondaryBtnText="Signup Now"
+  (submit)="submit()"
+  (navigate)="navigate()"
+>
+  <form [formGroup]="loginForm">
+    <app-input-primary 
+      formControlName="email" 
+      inputName="email" 
+      type="email" 
+      label="Email" 
+      placeholder="exemplo@gmail.com"
+    >
+      
+      <img src="svg/email-icon.svg" alt="email-icon">
+      <!--<img src="svg/password-icon.svg" alt="password-icon"> -->
+    </app-input-primary>
+    <app-input-primary 
+      formControlName="password" 
+      inputName="email" 
+      type="password" 
+      label="Password"
+    >
+
+      <img src="svg/password-icon.svg" alt="password-icon">
+    </app-input-primary>
+    <span>Forgot Password?</span>
+  </form>
+</app-default-login-layout>
